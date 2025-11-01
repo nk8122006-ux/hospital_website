@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+}
+h2 { margin-top: 30px; text-align: center; }
+.carousel-caption {
+  background: rgba(0,0,0,0.45);
+  padding: 15px;
+  border-radius: 8px;
+}
+form input, form textarea, form select {
+  margin-bottom: 12px;
+  padding: 10px;
+  width: 100%;
+}
+.btn { margin-top: 10px; }
